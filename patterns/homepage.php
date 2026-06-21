@@ -1,0 +1,62 @@
+<?php
+/**
+ * Title: Maverick homepage
+ * Slug: maverick/homepage
+ * Categories: featured
+ * Inserter: no
+ */
+?>
+<!-- wp:group {"tagName":"main","className":"site-main","layout":{"type":"default"}} -->
+<main id="top" class="wp-block-group site-main">
+<!-- wp:group {"tagName":"section","className":"hero section","layout":{"type":"constrained"}} -->
+<section class="wp-block-group hero section"><!-- wp:group {"align":"wide","className":"hero__inner","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignwide hero__inner"><!-- wp:paragraph {"className":"eyebrow reveal"} --><p class="eyebrow reveal">Independent creative studio in Kuwait</p><!-- /wp:paragraph --><!-- wp:heading {"level":1,"className":"hero__title reveal"} --><h1 class="wp-block-heading hero__title reveal">Ideas with nerve.<br>Work with purpose.</h1><!-- /wp:heading --><!-- wp:group {"className":"hero__footer reveal","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group hero__footer reveal"><!-- wp:paragraph {"className":"hero__summary"} --><p class="hero__summary">Maverick brings strategy, identity, campaigns, content and digital together to help ambitious brands move with clarity.</p><!-- /wp:paragraph --><!-- wp:buttons {"className":"button-group"} --><div class="wp-block-buttons button-group"><!-- wp:button {"className":"button"} --><div class="wp-block-button button"><a class="wp-block-button__link wp-element-button" href="#services">Explore our capabilities ↓</a></div><!-- /wp:button --><!-- wp:button {"className":"button button--text"} --><div class="wp-block-button button button--text"><a class="wp-block-button__link wp-element-button" href="#contact">Start a project ↗</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div>
+<!-- /wp:group --><!-- wp:group {"className":"hero-media reveal","layout":{"type":"constrained"}} -->
+<div class="wp-block-group hero-media reveal"><!-- wp:paragraph {"className":"hero-media__label"} --><p class="hero-media__label">Maverick / Visual communication</p><!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"hero-media__word"} --><h2 class="wp-block-heading hero-media__word" aria-hidden="true">M</h2><!-- /wp:heading --><!-- wp:paragraph {"className":"hero-media__note"} --><p class="hero-media__note">Kuwait<br>→ Everywhere</p><!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"about","className":"about section","layout":{"type":"constrained"}} -->
+<section id="about" class="wp-block-group about section"><!-- wp:group {"align":"wide","className":"section-intro","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide section-intro"><!-- wp:paragraph {"className":"eyebrow reveal"} --><p class="eyebrow reveal">About Maverick</p><!-- /wp:paragraph --><!-- wp:group {"className":"section-intro__content reveal","layout":{"type":"constrained"}} -->
+<div class="wp-block-group section-intro__content reveal"><!-- wp:heading {"level":2} --><h2 class="wp-block-heading">One clear idea can change everything.</h2><!-- /wp:heading --><!-- wp:columns {"className":"about__copy"} -->
+<div class="wp-block-columns about__copy"><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph --><p>We are an independent visual communication studio based in Kuwait. We turn complex business challenges into sharp, useful creative work.</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph --><p>From the first strategic question to the final frame, we keep the thinking and making connected. The result is work that feels coherent wherever people meet it.</p><!-- /wp:paragraph --></div><!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --><!-- wp:columns {"align":"wide","className":"facts-list reveal"} -->
+<div class="wp-block-columns alignwide facts-list reveal"><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph --><p><span>01</span>Kuwait based</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph --><p><span>02</span>Independent by design</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph --><p><span>03</span>Strategy through delivery</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph --><p><span>04</span>Built around the brief</p><!-- /wp:paragraph --></div><!-- /wp:column --></div>
+<!-- /wp:columns --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"services","className":"services section section--dark","layout":{"type":"constrained"}} -->
+<section id="services" class="wp-block-group services section section--dark"><!-- wp:group {"align":"wide","className":"section-header reveal","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide section-header reveal"><!-- wp:paragraph {"className":"eyebrow"} --><p class="eyebrow">Capabilities</p><!-- /wp:paragraph --><!-- wp:heading {"level":2} --><h2 class="wp-block-heading">One team for the whole brand experience.</h2><!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"align":"wide","className":"services-list reveal","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignwide services-list reveal">
+<!-- wp:group {"className":"service-item","layout":{"type":"default"}} --><div class="wp-block-group service-item"><!-- wp:paragraph {"className":"service-item__number"} --><p class="service-item__number">01</p><!-- /wp:paragraph --><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Strategy &amp; positioning</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Research, brand foundations, naming and the decisions that give creative work a clear direction.</p><!-- /wp:paragraph --><!-- wp:html --><span aria-hidden="true">↗</span><!-- /wp:html --></div><!-- /wp:group -->
+<!-- wp:group {"className":"service-item","layout":{"type":"default"}} --><div class="wp-block-group service-item"><!-- wp:paragraph {"className":"service-item__number"} --><p class="service-item__number">02</p><!-- /wp:paragraph --><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Brand identity</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Distinctive visual and verbal systems designed to stay coherent as a business grows.</p><!-- /wp:paragraph --><!-- wp:html --><span aria-hidden="true">↗</span><!-- /wp:html --></div><!-- /wp:group -->
+<!-- wp:group {"className":"service-item","layout":{"type":"default"}} --><div class="wp-block-group service-item"><!-- wp:paragraph {"className":"service-item__number"} --><p class="service-item__number">03</p><!-- /wp:paragraph --><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Campaigns &amp; content</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Big ideas, social systems, art direction and content that earn attention across channels.</p><!-- /wp:paragraph --><!-- wp:html --><span aria-hidden="true">↗</span><!-- /wp:html --></div><!-- /wp:group -->
+<!-- wp:group {"className":"service-item","layout":{"type":"default"}} --><div class="wp-block-group service-item"><!-- wp:paragraph {"className":"service-item__number"} --><p class="service-item__number">04</p><!-- /wp:paragraph --><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Digital experiences</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Websites and digital products that pair useful interactions with a strong visual point of view.</p><!-- /wp:paragraph --><!-- wp:html --><span aria-hidden="true">↗</span><!-- /wp:html --></div><!-- /wp:group -->
+<!-- wp:group {"className":"service-item","layout":{"type":"default"}} --><div class="wp-block-group service-item"><!-- wp:paragraph {"className":"service-item__number"} --><p class="service-item__number">05</p><!-- /wp:paragraph --><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Film, photo &amp; motion</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Concept, direction, production and post, shaped as one connected creative process.</p><!-- /wp:paragraph --><!-- wp:html --><span aria-hidden="true">↗</span><!-- /wp:html --></div><!-- /wp:group -->
+<!-- wp:group {"className":"service-item","layout":{"type":"default"}} --><div class="wp-block-group service-item"><!-- wp:paragraph {"className":"service-item__number"} --><p class="service-item__number">06</p><!-- /wp:paragraph --><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Experiences &amp; environments</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Launches, events and physical spaces that make the brand tangible in the real world.</p><!-- /wp:paragraph --><!-- wp:html --><span aria-hidden="true">↗</span><!-- /wp:html --></div><!-- /wp:group -->
+</div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"approach","className":"approach section","layout":{"type":"constrained"}} -->
+<section id="approach" class="wp-block-group approach section"><!-- wp:group {"align":"wide","className":"approach__lead reveal","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide approach__lead"><!-- wp:paragraph {"className":"eyebrow"} --><p class="eyebrow">How we work</p><!-- /wp:paragraph --><!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Keep the idea strong. Keep the process human.</h2><!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:columns {"align":"wide","className":"process-list reveal"} -->
+<div class="wp-block-columns alignwide process-list"><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph {"className":"process-list__number"} --><p class="process-list__number">01</p><!-- /wp:paragraph --><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Find the truth</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Listen closely, ask better questions and define the problem worth solving.</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph {"className":"process-list__number"} --><p class="process-list__number">02</p><!-- /wp:paragraph --><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Make the leap</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Turn the strategy into a bold, ownable idea with room to grow.</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph {"className":"process-list__number"} --><p class="process-list__number">03</p><!-- /wp:paragraph --><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Build the system</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Design every expression so the idea stays recognizable and useful.</p><!-- /wp:paragraph --></div><!-- /wp:column --><!-- wp:column --><div class="wp-block-column"><!-- wp:paragraph {"className":"process-list__number"} --><p class="process-list__number">04</p><!-- /wp:paragraph --><!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Make it real</h3><!-- /wp:heading --><!-- wp:paragraph --><p>Produce, launch and refine with care for the details people actually experience.</p><!-- /wp:paragraph --></div><!-- /wp:column --></div>
+<!-- /wp:columns --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","anchor":"contact","className":"contact-cta section","layout":{"type":"constrained"}} -->
+<section id="contact" class="wp-block-group contact-cta section"><!-- wp:group {"align":"wide","className":"reveal","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignwide reveal"><!-- wp:paragraph {"className":"eyebrow"} --><p class="eyebrow">Your next project</p><!-- /wp:paragraph --><!-- wp:heading {"level":2} --><h2 class="wp-block-heading">Got something ambitious in mind?<br><span>Let’s give it a shape people remember.</span></h2><!-- /wp:heading --><!-- wp:buttons {"className":"button-group"} --><div class="wp-block-buttons button-group"><!-- wp:button {"className":"button button--light"} --><div class="wp-block-button button button--light"><a class="wp-block-button__link wp-element-button" href="mailto:info@maverick-vc.com?subject=Start%20a%20project">Start a project ↗</a></div><!-- /wp:button --></div><!-- /wp:buttons --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+</main>
+<!-- /wp:group -->

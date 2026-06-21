@@ -1,0 +1,23 @@
+/*
+Theme Name: Maverick
+Author: Hassan Sheaib
+Description: A bold, editorial block theme for Maverick creative studio.
+Version: 2.0.0
+Text Domain: maverick
+Requires at least: 6.6
+Requires PHP: 8.1
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+}
+
+body {
+  margin: 0;
+}
